@@ -652,7 +652,7 @@ function App() {
               </a>
 
               <a
-                href="https://linkedin.com/in/ahmed-elromaissy-455408228"
+                href="https://linkedin.com/in/ahmad-alromaissy-455408228"
                 target="_blank"
                 rel="noreferrer"
               >
