@@ -89,7 +89,7 @@ function App() {
       {/* HERO */}
       <section id="home" className="hero">
         <div className="hero-content">
-          <p className="eyebrow">FULL-STACK DEVELOPER</p>
+          <p className="eyebrow">Software Enginner | FULL-STACK DEVELOPER</p>
 
           <h1>
             Building practical
@@ -98,7 +98,7 @@ function App() {
           </h1>
 
           <p className="hero-text">
-            I'm Ahmad Alromaissy, a Full-Stack Developer focused on building
+            I'm Ahmad Alromaissy, a Software Engineer | Full-Stack Developer focused on building
             modern applications with C#, ASP.NET Core, React.js and SQL Server.
           </p>
 
