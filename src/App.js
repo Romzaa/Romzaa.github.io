@@ -77,7 +77,7 @@ function App() {
           </div>
 
           <a
-            href="/Ahmad-Alromaissy-Sw-Dev-CV.pdf"
+            href="/Ahmad_Alromaissy_Software_Engineer_CV.pdf"
             target="_blank"
             rel="noreferrer"
           >
@@ -108,7 +108,7 @@ function App() {
             </a>
 
             <a
-              href="/Ahmad-Alromaissy-Sw-Dev-CV.pdf"
+              href="/Ahmad_Alromaissy_Software_Engineer_CV.pdf"
               download
               className="btn btn-secondary"
             >
