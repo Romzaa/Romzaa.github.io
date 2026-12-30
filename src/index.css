@@ -19,6 +19,11 @@ a {
   text-decoration: none;
 }
 
+.login {
+  color: #a8a47d;
+  font-size: 12px;
+  margin-top: 10px;
+}
 .portfolio {
   min-height: 100vh;
   background:

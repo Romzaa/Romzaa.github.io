@@ -5,7 +5,7 @@ function App() {
     {
       number: "01",
       title: "Full-Stack E-Commerce Platform",
-      login: "ahmad@mail.com    P@ssw0rd ",
+      login: <p className="login">ahmad@mail.com    P@ssw0rd </p>,
       description:
         "Production-deployed e-commerce platform built with React.js and ASP.NET Core Web API. Includes authentication and authorization, product management, cart and checkout workflows, Stripe payments and webhooks, Redis, search, filtering, pagination, and an admin dashboard.",
       tech: [
@@ -24,7 +24,7 @@ function App() {
     {
       number: "02",
       title: "Gym Management System",
-      login: "omar@mail.com    P@ssw0rd ",
+      login: <p className="login">omar@mail.com    P@ssw0rd </p>,
       description:
         "Full-stack gym management application built with ASP.NET Core MVC, C#, Entity Framework Core, and SQL Server, featuring database-driven gym management and CRUD workflows.",
       tech: [
